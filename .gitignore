@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+.env
+checkpoints/
+wandb/
+runs/
+data/
+*.pt
+*.ckpt
+*.npy
+*.npz

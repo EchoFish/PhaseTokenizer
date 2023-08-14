@@ -1,3 +1,3 @@
-# phase-tokenizer
+# PhaseTokenizer
 
-wip - discrete tokenization of sar tiles for use w/ mmlms.
+WIP: phase-aware tokenizer for SAR.

@@ -1,5 +1,5 @@
 # PhaseTokenizer
 
-Phase-aware tokenizer for SAR imagery. See config/ and train.py.
+Phase-aware tokenizer for SAR imagery.
 
-WIP, paper soon.
+Paper in submission. Code will follow.

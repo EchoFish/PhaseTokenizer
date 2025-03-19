@@ -79,3 +79,6 @@ def compute_fid(r: torch.Tensor, f: torch.Tensor) -> float:
 
 if __name__ == "__main__":
     main()
+
+# NOTE: do not run with the default torchvision resnet — numbers will be
+# uninterpretable. We're using a SAR-finetuned one for the paper.

@@ -25,3 +25,13 @@ def test_straight_through_passes_grad():
     zq, _, _ = cb(z)
     zq.sum().backward()
     assert z.grad is not None and z.grad.abs().sum() > 0
+
+
+def test_determinism_with_seed():
+    import torch
+    from phasetokenizer.codebook import ToroidalCodebook
+    torch.manual_seed(0)
+    cb1 = ToroidalCodebook(n_codes=8, dim=4).eval()
+    torch.manual_seed(0)
+    cb2 = ToroidalCodebook(n_codes=8, dim=4).eval()
+    assert torch.allclose(cb1.codes, cb2.codes)
